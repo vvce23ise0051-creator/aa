@@ -1,4 +1,4 @@
-```yaml
+
 name: Java CI/CD Pipeline
 
 on:
@@ -26,4 +26,4 @@ jobs:
       - name: Build using Maven
         run: mvn clean install
         working-directory: demo
-```
+
